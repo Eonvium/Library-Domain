@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=espeak-ng
+Version=1.52.0
+Upstream=https://github.com/espeak-ng/espeak-ng.git
+ReleaseRef=1.52.0
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:18:20Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=4870adfa25b1a32b4361592f1be8a40337c58d6c

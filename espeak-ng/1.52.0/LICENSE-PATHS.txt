@@ -1,0 +1,8 @@
+./COPYING
+./COPYING.APACHE
+./COPYING.BSD2
+./COPYING.UCD
+./src/ucd-tools/AUTHORS
+./src/ucd-tools/COPYING
+./src/ucd-tools/COPYING.UCD
+./src/windows/installer/License_GPLv3.rtf
