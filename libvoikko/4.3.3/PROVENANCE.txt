@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=libvoikko
+Version=4.3.3
+Upstream=https://www.puimula.org/voikko-sources/libvoikko/libvoikko-4.3.3.tar.gz
+ReleaseRef=libvoikko-4.3.3.tar.gz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:18:19Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=d1162965c61de44f72162fd87ec1394bd4f90f87bc8152d13fe4ae692fdc73fa
+ArchiveBytesPreserved=yes
