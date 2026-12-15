@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=libunibreak
+Version=6.1
+Upstream=https://github.com/adah1972/libunibreak.git
+ReleaseRef=libunibreak_6_1
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:54Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=304585d8e2d63187507368d612c3d5fff1486368
