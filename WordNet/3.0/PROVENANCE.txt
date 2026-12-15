@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=WordNet
+Version=3.0
+Upstream=https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz
+ReleaseRef=WordNet-3.0.tar.gz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:18:36Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52
+ArchiveBytesPreserved=yes

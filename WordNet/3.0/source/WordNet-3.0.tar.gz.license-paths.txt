@@ -1,0 +1,5 @@
+WordNet-3.0/README
+WordNet-3.0/AUTHORS
+WordNet-3.0/COPYING
+WordNet-3.0/LICENSE
+WordNet-3.0/lib/wnres/license.txt
