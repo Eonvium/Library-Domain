@@ -1,0 +1,6 @@
+./AUTHORS
+./COPYING
+./COPYING.LESSER
+./COPYING.MPL
+./license.hunspell
+./license.myspell

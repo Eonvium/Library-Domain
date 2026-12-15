@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=Hunspell
+Version=1.7.2
+Upstream=https://github.com/hunspell/hunspell.git
+ReleaseRef=v1.7.2
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:12Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=2969be996acad84b91ab3875b1816636fe61a40e
