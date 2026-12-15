@@ -1,0 +1,7 @@
+aspell-0.60.8.3/maintainer/README.md
+aspell-0.60.8.3/COPYING
+aspell-0.60.8.3/README
+aspell-0.60.8.3/manual/aspell.html/Copying.html
+aspell-0.60.8.3/manual/aspell.html/Authors.html
+aspell-0.60.8.3/manual/readme.texi
+aspell-0.60.8.3/manual/aspell-dev.html/Copying.html

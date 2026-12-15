@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=Aspell
+Version=0.60.8.3
+Upstream=https://ftp.gnu.org/gnu/aspell/aspell-0.60.8.3.tar.gz
+ReleaseRef=aspell-0.60.8.3.tar.gz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:18:15Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=0534eae11132405120d11e46bf595bd5dd189bc124ba77a5dd6aae861b48a162
+ArchiveBytesPreserved=yes
