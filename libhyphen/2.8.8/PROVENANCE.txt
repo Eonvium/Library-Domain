@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=libhyphen
+Version=2.8.8
+Upstream=https://github.com/hunspell/hyphen.git
+ReleaseRef=v2.8.8
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:56Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=d4cd34b4da17e74c629dbac78e2c6e479bca45f7
