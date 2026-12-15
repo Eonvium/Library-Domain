@@ -1,0 +1,8 @@
+./AUTHORS
+./LICENSE
+./bindings/python-examples/AUTHORS
+./bindings/python-examples/LICENSE
+./bindings/python/AUTHORS
+./bindings/python/LICENSE
+./data/id/LICENSE
+./link-grammar/minisat/LICENSE

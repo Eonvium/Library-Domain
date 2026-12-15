@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=LinkGrammar
+Version=5.12.5
+Upstream=https://github.com/opencog/link-grammar.git
+ReleaseRef=link-grammar-5.12.5
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:18:31Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=c766fe24e34d933fa112b2bb5d494803becf1407
