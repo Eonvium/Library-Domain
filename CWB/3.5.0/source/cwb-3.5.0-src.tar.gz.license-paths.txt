@@ -1,0 +1,3 @@
+cwb-3.5.0-src/AUTHORS
+cwb-3.5.0-src/COPYING
+cwb-3.5.0-src/README

@@ -1,0 +1,7 @@
+8cf3a37db7c2e8549d478966b1840726a40a20ba85f39044ec6cd4a5484482f5  ./ADMISSION-CANDIDATE.tsv
+840fbdf81b30b267e4cada9585452053aa5b2c9e50e930101dccb2c302034bbc  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+20bbd00b7c830389ce384fe70124bc0f55ea7f3d70afc3a159e6530d51b24059  ./source/cwb-3.5.0-src.tar.gz
+7c842d725165123fe646bdb98cb08302565e8f685d62426f7876600008a11d9f  ./source/cwb-3.5.0-src.tar.gz.contents.txt
+aeeea0d7c8d7fe4a7decc714d3b778bd9368ed42c96c5d8ead7a5ffb9c6b69f5  ./source/cwb-3.5.0-src.tar.gz.effective-url.txt
+262a36b57b41160f8b55a61f667ad1fc05dac810fe199a72bcd5474bf5d0764f  ./source/cwb-3.5.0-src.tar.gz.license-paths.txt

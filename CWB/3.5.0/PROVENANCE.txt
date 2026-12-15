@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Domain
+Library=CWB
+Version=3.5.0
+Upstream=https://downloads.sourceforge.net/project/cwb/cwb/cwb-3.5/source/cwb-3.5.0-src.tar.gz
+ReleaseRef=cwb-3.5.0-src.tar.gz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:48Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=20bbd00b7c830389ce384fe70124bc0f55ea7f3d70afc3a159e6530d51b24059
+ArchiveBytesPreserved=yes
